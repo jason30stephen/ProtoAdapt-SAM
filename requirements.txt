@@ -1,0 +1,4 @@
+# Install the matching torch / torchvision pair for your platform first.
+numpy>=1.24,<2
+Pillow>=9.4,<13
+scipy>=1.10,<2

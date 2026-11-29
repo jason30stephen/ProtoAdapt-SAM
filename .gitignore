@@ -1,0 +1,27 @@
+# Dataset images and model weights (keep the bundled split lists).
+/data/
+/datasets/data/
+/checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Generated results and caches.
+/outputs/
+/results/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+*.log
+*_debug.txt
+
+# Local tooling and OS files.
+.DS_Store
+.vscode/
+.idea/
+.venv/
+~$*
+
+/RELEASE_CHECKS.md
